@@ -1,4 +1,6 @@
 ﻿index_name,url,error
+Nifty Bank,https://www.niftyindices.com/IndexConstituent/ind_niftybanklist.csv,"Error tokenizing data. C error: Expected 3 fields in line 8, saw 6
+"
 Nifty Private Bank,https://www.niftyindices.com/IndexConstituent/ind_niftyprivatebanklist.csv,"Error tokenizing data. C error: Expected 3 fields in line 8, saw 6
 "
 Nifty India Defence,https://www.niftyindices.com/IndexConstituent/ind_niftyindiadefencelist.csv,"Error tokenizing data. C error: Expected 3 fields in line 8, saw 6
